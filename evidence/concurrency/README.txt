@@ -1,0 +1,1 @@
+Evidence for Section 7.3 concurrency and failure: (1) 20 clients submitting marks at once with all 20 stored and no deadlock, (2) one subscribed student offline while others are notified, (3) server stopped mid-call, (4) log showing no lost update. To be added after running tests.
